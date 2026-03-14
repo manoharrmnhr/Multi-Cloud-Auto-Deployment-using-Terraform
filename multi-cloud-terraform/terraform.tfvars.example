@@ -1,0 +1,25 @@
+# ============================================================
+# terraform.tfvars.example
+# Copy this file to terraform.tfvars and fill in your values.
+# NEVER commit terraform.tfvars to version control!
+# ============================================================
+
+# General
+project_name = "multi-cloud-demo"
+environment  = "dev"
+local_domain = "multicloud.local"
+
+# ── AWS Credentials ───────────────────────
+aws_access_key    = "YOUR_AWS_ACCESS_KEY_ID"
+aws_secret_key    = "YOUR_AWS_SECRET_ACCESS_KEY"
+aws_region        = "us-east-1"
+aws_instance_type = "t2.micro"
+aws_ami_id        = "ami-0c7217cdde317cfec"   # Ubuntu 22.04 LTS
+aws_key_name      = "your-ec2-keypair-name"
+
+# ── GCP Credentials ───────────────────────
+gcp_project_id       = "your-gcp-project-id"
+gcp_region           = "us-central1"
+gcp_zone             = "us-central1-a"
+gcp_machine_type     = "e2-micro"
+gcp_credentials_file = "~/.gcp/credentials.json"
